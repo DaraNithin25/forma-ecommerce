@@ -1,4 +1,5 @@
 package com.forma.shop.auth;
+import org.springframework.security.core.AuthenticationException;
 import jakarta.validation.Valid;import jakarta.validation.constraints.*;import org.springframework.http.HttpStatus;import org.springframework.security.authentication.*;import org.springframework.security.crypto.password.PasswordEncoder;import org.springframework.web.bind.annotation.*;import org.springframework.web.server.ResponseStatusException;import java.util.Map;
 @RestController @RequestMapping("/api/auth") public class AuthController {
  private final UserRepository users;private final PasswordEncoder encoder;private final AuthenticationManager auth;private final JwtService jwt;
